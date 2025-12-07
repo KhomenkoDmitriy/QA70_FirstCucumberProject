@@ -24,4 +24,13 @@ public class HomePage extends BasePage{
         click(loginLink);
         return new LoginPages(driver);
     }
+
+    @FindBy(xpath = "//a[normalize-space()='Let car work']")
+    WebElement letCarWorkLink;
+
+    public LetCarWorkPages clickOnLetCarWorkLink() {
+        click(letCarWorkLink);
+        return new LetCarWorkPages(driver);
+    }
+
 }

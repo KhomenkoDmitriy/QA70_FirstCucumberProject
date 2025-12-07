@@ -22,7 +22,6 @@ public class BasePage {
         driver = new ChromeDriver();
         driver.manage().window().maximize();
     }
-
     public void openURL() {
         driver.get("https://icarro-v1.netlify.app/search?page=0&size=10");
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));

@@ -28,4 +28,5 @@ public class LoginSteps {
     public void user_verifies_Success_message_is_displayed(){
         new LoginPages(driver).isSuccessTextPresent("You are logged in success");
     }
+
 }
